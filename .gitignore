@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Datasets & large ML binaries (commit only metadata/reports until approved)
+backend/datasets/*
+!backend/datasets/.gitkeep
+backend/ml/**/*.pkl
+backend/ml/**/*.joblib
+backend/ml/**/*.h5
+backend/ml/**/*.keras
+backend/ml/**/*.tflite
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

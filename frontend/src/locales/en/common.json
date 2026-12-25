@@ -1,0 +1,478 @@
+{
+  "brand": {
+    "name": "Earnifier 2.0",
+    "tagline": "Let AI Sell, You Earn."
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "save": "Save changes",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "backHome": "Back to Home",
+    "language": "Language",
+    "notConfiguredTitle": "Supabase is not configured yet",
+    "notConfiguredBody": "Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to frontend/.env to enable login, sign-up, and profile saving.",
+    "emptyState": "Nothing here yet.",
+    "phaseLabel": "Phase {{number}}"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "aiTools": "AI Tools",
+    "marketplace": "Marketplace",
+    "produce": "Produce",
+    "suppliers": "Suppliers",
+    "marketInsights": "Market Insights",
+    "weather": "Weather",
+    "assistant": "Assistant",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "profile": "Profile",
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "roles": {
+    "farmer": "Farmer",
+    "buyer": "Buyer",
+    "supplier": "Supplier",
+    "admin": "Admin",
+    "pendingApproval": "Pending admin approval",
+    "approved": "Approved"
+  },
+  "home": {
+    "heroEyebrow": "AI-Powered Smart Agriculture for India",
+    "heroTitle": "Smarter Farming. Greater Earnings.",
+    "heroSubtitle": "Data-backed crop insights, transparent input buying, and direct produce selling built for Indian farmers — starting with honest tools you can actually trust.",
+    "heroCtaFeatures": "Explore Features",
+    "heroCtaMarketplace": "Explore Marketplace",
+    "heroImageAlt": "Lush green Indian farmland at golden sunrise with morning dew on crop rows",
+    "heroNotice": "Phase 1 foundation is live. AI models, marketplace, and weather integrations are rolling out step by step and clearly marked Coming soon until tested.",
+    "aiSectionTitle": "Four AI Tools Built for Real Farm Decisions",
+    "aiSectionSubtitle": "Each model will be trained on approved public datasets, evaluated on real test data, and shipped with clear limitations — never guesses presented as guarantees.",
+    "aiCards": {
+      "crop": {
+        "title": "Crop Recommendation",
+        "desc": "Get top-3 suitable crop suggestions from soil NPK, pH, temperature, humidity, and rainfall.",
+        "phase": "Planned for Phase 2"
+      },
+      "disease": {
+        "title": "Disease Detection",
+        "desc": "Upload a leaf photo to check supported crop diseases with quality checks and honest confidence limits.",
+        "phase": "Planned for Phase 3"
+      },
+      "price": {
+        "title": "Price Prediction",
+        "desc": "Explore short-term mandi price forecasts compared directly against recent market baselines.",
+        "phase": "Planned for Phase 5"
+      },
+      "fertilizer": {
+        "title": "Fertilizer Guidance",
+        "desc": "See fertilizer category suggestions backed by soil data — with advice to verify via a soil test.",
+        "phase": "Planned for Phase 5"
+      }
+    },
+    "whyUsTitle": "Why Farmers Choose Earnifier 2.0",
+    "whyUsSubtitle": "Built for clarity, honesty, and everyday usability on Indian mobile networks.",
+    "whyUs": {
+      "honestAi": {
+        "title": "Honest, Explainable AI",
+        "desc": "No inflated guarantees. Every recommendation will show model limits and encourage local expert confirmation."
+      },
+      "multilingual": {
+        "title": "English, Hindi & Marathi",
+        "desc": "Designed from day one for regional languages with clear Devanagari typography."
+      },
+      "privacy": {
+        "title": "Strict Privacy & Security",
+        "desc": "Your farm locations, scans, and orders stay private behind backend checks and database Row Level Security."
+      },
+      "cod": {
+        "title": "Cash on Delivery First",
+        "desc": "Upcoming marketplace checkout supports cash on delivery only, with stock protection built in."
+      }
+    },
+    "howItWorksTitle": "How It Works",
+    "howItWorksSteps": {
+      "step1": {
+        "title": "1. Create your account",
+        "desc": "Sign up as a Farmer, Buyer, or Supplier. Admin accounts can never be created publicly."
+      },
+      "step2": {
+        "title": "2. Use AI insights",
+        "desc": "Run crop, disease, price, and fertilizer tools as each phase launches and save results privately."
+      },
+      "step3": {
+        "title": "3. Buy inputs & sell produce",
+        "desc": "Connect with verified suppliers and list crops with AI-drafted descriptions you approve before publishing."
+      }
+    },
+    "previewsTitle": "Upcoming Platform Modules",
+    "previewsSubtitle": "These sections are currently under construction. We show no fake listings, prices, or statistics.",
+    "previews": {
+      "products": {
+        "title": "Input Marketplace",
+        "desc": "Seeds, fertilizers, equipment, irrigation, organic supplies, and tools from approved suppliers."
+      },
+      "market": {
+        "title": "Market Insights",
+        "desc": "Agmarknet mandi price history, market comparisons, and clearly labeled source dates."
+      },
+      "suppliers": {
+        "title": "Supplier Connect",
+        "desc": "Search verified agricultural input suppliers by district with protected contact details."
+      },
+      "weather": {
+        "title": "Farm Weather",
+        "desc": "Local current conditions, rainfall updates, and multi-day forecasts for your saved farm locations."
+      }
+    },
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": {
+      "q1": {
+        "q": "Can I use Earnifier 2.0 right now?",
+        "a": "Yes — Phase 1 includes the home experience, multilingual interface, About page, AI Tools overview, and secure account sign-up, login, password reset, and profile management (once connected to your Supabase project)."
+      },
+      "q2": {
+        "q": "Why are some features marked Coming soon?",
+        "a": "We build and verify one phase at a time with real datasets and tests. Features stay clearly labeled Coming soon until they genuinely work end to end."
+      },
+      "q3": {
+        "q": "How will payments work in the marketplace?",
+        "a": "Checkout will support Cash on Delivery (COD) only. No online payment gateways are enabled."
+      },
+      "q4": {
+        "q": "Can anyone sign up as an Admin?",
+        "a": "No. Public sign-up only allows Farmer, Buyer, and Supplier roles. Suppliers also require Admin approval before selling inputs."
+      },
+      "q5": {
+        "q": "Are AI predictions guaranteed?",
+        "a": "No. Every AI tool will explain its data limits and encourage confirming important crop or fertilizer decisions with a soil test and local agriculture expert."
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "About Earnifier 2.0",
+    "title": "Practical AI built with respect for Indian farmers.",
+    "imageAlt": "Indian farmer hands gently inspecting fertile dark soil and young green seedlings",
+    "storyTitle": "Our Mission",
+    "storyBody": "Earnifier 2.0 brings decision support, farm input buying, and direct produce selling under one clean platform. Instead of hype, fake numbers, or cluttered dashboards, we build step by step using approved public datasets and real verification.",
+    "whoTitle": "Who Earnifier 2.0 Serves",
+    "roles": {
+      "farmerDesc": "Access AI guidance, purchase inputs from approved suppliers, list produce with buyer ordering, and keep records private.",
+      "buyerDesc": "Browse farmer-listed produce, compare details, and place Cash on Delivery orders transparently.",
+      "supplierDesc": "List farm inputs, manage stock, and process incoming orders after Admin verification and approval."
+    },
+    "principlesTitle": "Our Product Commitments",
+    "principles": {
+      "p1": "Real data only — never invented prices, fake reviews, or made-up impact statistics.",
+      "p2": "Mobile-first and readable in English, Hindi, and Marathi on slower connections.",
+      "p3": "Role-based permissions enforced on both the backend API and database Row Level Security."
+    }
+  },
+  "aiTools": {
+    "eyebrow": "AI Tools Overview",
+    "title": "Four focused models, built honestly.",
+    "subtitle": "All four tools below are scheduled for Phases 2, 3, and 5 after dataset approval and testing. None are active yet.",
+    "inputsLabel": "Planned inputs",
+    "evaluationLabel": "Evaluation plan",
+    "tools": {
+      "crop": {
+        "title": "Crop Recommendation",
+        "model": "Random Forest Classifier",
+        "phase": "Phase 2",
+        "inputs": "N, P, K, temperature, humidity, pH, rainfall (units matching approved dataset)",
+        "eval": "Accuracy, precision, recall, F1 score, confusion matrix, and top-3 crop explanations."
+      },
+      "disease": {
+        "title": "Disease Detection",
+        "model": "CNN Transfer Learning (e.g., MobileNet)",
+        "phase": "Phase 3",
+        "inputs": "Crop leaf photograph with blur, non-leaf, and confidence rejection checks",
+        "eval": "Held-out test set plus separate real field photos, class-wise metrics, and confusion matrix."
+      },
+      "price": {
+        "title": "Price Prediction",
+        "model": "Random Forest Regression",
+        "phase": "Phase 5",
+        "inputs": "Crop, market, and forecast date using only past historical prices",
+        "eval": "Chronological split (never random), MAE, RMSE, R², and comparison against a last-known-price baseline."
+      },
+      "fertilizer": {
+        "title": "Fertilizer Recommendation",
+        "model": "Decision Tree Classifier",
+        "phase": "Phase 5",
+        "inputs": "Only columns verified in the approved public dataset (e.g., N, P, K, crop, soil, pH, moisture)",
+        "eval": "Accuracy, precision, recall, F1 score, confusion matrix, and soil-test guidance (never invented dosages)."
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to manage your Earnifier 2.0 profile and saved farm data.",
+    "signupTitle": "Create your account",
+    "signupSubtitle": "Choose your role below. Admin accounts cannot be created through public sign-up.",
+    "forgotTitle": "Reset your password",
+    "forgotSubtitle": "Enter your email address and we will send you a password reset link.",
+    "resetTitle": "Set a new password",
+    "resetSubtitle": "Choose a strong password with at least 8 characters.",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Enter your full name",
+    "role": "Account type",
+    "supplierNote": "Supplier accounts start unapproved and must be approved by an Admin before listing products.",
+    "submitLogin": "Log in",
+    "submitSignup": "Create account",
+    "submitForgot": "Send reset link",
+    "submitReset": "Update password",
+    "forgotLink": "Forgot password?",
+    "noAccount": "New to Earnifier 2.0?",
+    "hasAccount": "Already have an account?",
+    "signupSuccess": "Account created! Check your email to confirm your address before logging in (if email confirmation is enabled in your Supabase project).",
+    "forgotSuccess": "If an account exists for that email, a reset link has been sent.",
+    "resetSuccess": "Your password has been updated. You can now continue to your profile.",
+    "errors": {
+      "invalidEmail": "Please enter a valid email address.",
+      "shortPassword": "Password must be at least 8 characters long.",
+      "passwordMismatch": "Passwords do not match.",
+      "missingName": "Please enter your full name."
+    }
+  },
+  "profile": {
+    "title": "Your Profile",
+    "subtitle": "Manage your account details, preferred language, and saved farm locations.",
+    "accountDetails": "Account Details",
+    "phone": "Phone number",
+    "phonePlaceholder": "+91 9876543210",
+    "state": "State",
+    "statePlaceholder": "e.g., Maharashtra",
+    "district": "District",
+    "districtPlaceholder": "e.g., Pune",
+    "village": "Village / Town",
+    "villagePlaceholder": "e.g., Baramati",
+    "savedSuccess": "Profile updated successfully.",
+    "locationsTitle": "Saved Farm Locations",
+    "locationsSubtitle": "These locations are private to your account (protected by Row Level Security).",
+    "locationLabel": "Location name",
+    "locationLabelPlaceholder": "e.g., North Plot",
+    "pincode": "6-digit Pincode",
+    "pincodePlaceholder": "e.g., 413102",
+    "addLocation": "Add location",
+    "noLocations": "No saved locations yet. Add your first farm plot above.",
+    "locationAdded": "Location saved.",
+    "locationDeleted": "Location removed."
+  },
+  "protected": {
+    "dashboardTitle": "Farmer Dashboard",
+    "dashboardComing": "Your full Farmer Dashboard (with weather, saved predictions, disease scans, orders, and listings from real data) is scheduled for Phase 4.",
+    "adminTitle": "Admin Area",
+    "adminComing": "Supplier approval and listing moderation screens are scheduled for Phase 6.",
+    "adminVerified": "Backend role check passed: Admin access verified.",
+    "unauthorizedTitle": "Access Restricted",
+    "unauthorizedBody": "Your account role ({{role}}) does not have permission to view this page.",
+    "signInPrompt": "Please log in to view this page.",
+    "goToProfile": "Open Profile"
+  },
+  "footer": {
+    "desc": "AI-powered smart agriculture platform for India. Built step by step with honest data and transparent tools.",
+    "linksTitle": "Platform",
+    "legalNote": "Phase 1 — Foundation & Authentication. Features marked Coming soon are not yet live.",
+    "copyright": "© {{year}} Earnifier 2.0. All rights reserved."
+  },
+  "pages": {
+    "openTool": "Open Tool",
+    "crop": {
+      "title": "Crop Recommendation",
+      "badge": "Random Forest Classifier",
+      "subtitle": "Enter soil NPK, climate, and rainfall values. Results show the top 3 crop candidates with relative model scores — never a guaranteed yield.",
+      "fields": {
+        "N": "Nitrogen (N ratio)",
+        "P": "Phosphorus (P ratio)",
+        "K": "Potassium (K ratio)",
+        "temperature": "Temperature (°C)",
+        "humidity": "Humidity (%)",
+        "ph": "Soil pH",
+        "rainfall": "Rainfall (mm)"
+      },
+      "submit": "Get Top 3 Crop Suggestions",
+      "loading": "Running model...",
+      "loginError": "Please log in to run predictions and save results.",
+      "rank": "#{{rank}} Suggestion",
+      "score": "Score: {{value}}%"
+    },
+    "disease": {
+      "title": "Disease Detection",
+      "badge": "MobileNetV2 (Pending weights)",
+      "subtitle": "Upload a clear close-up photo of a crop leaf (JPEG, PNG, or WebP, max 5 MB). Automatic quality, blur, and foliage checks run before diagnosis — note that automated rejection can still fail on tricky backgrounds.",
+      "dropPrompt": "Click to choose a leaf photograph",
+      "dropHint": "JPEG, PNG, or WebP · Max 5 MB",
+      "submit": "Run Quality Check & Scan",
+      "loading": "Checking image...",
+      "missingFile": "Please select a leaf image first.",
+      "loginError": "Please log in to scan leaves and save scan history.",
+      "resultTitle": "Scan Result: {{status}}",
+      "metrics": "Sharpness score: {{sharpness}} · Foliage color ratio: {{ratio}}%",
+      "previewAlt": "Selected leaf preview"
+    },
+    "price": {
+      "title": "Price Prediction",
+      "badge": "Random Forest Regression",
+      "subtitle": "Short-term forecast (1–30 days ahead) compared against your last known mandi price. Random Forest cannot predict outside the price range seen during training.",
+      "crop": "Crop",
+      "market": "Market (Mandi)",
+      "forecastDate": "Forecast Date (1–30 days ahead)",
+      "recentPrices": "Recent Past Prices (₹/quintal, comma-separated)",
+      "submit": "Compare Baseline & Forecast",
+      "loading": "Checking...",
+      "loginError": "Please log in to check price forecasts.",
+      "invalidPrices": "Enter at least one positive recent price (comma separated).",
+      "baseline": "Last-Known-Price Baseline: ₹{{value}}",
+      "predicted": "Predicted Price:",
+      "pending": "Pending trained Agmarknet model"
+    },
+    "fertilizer": {
+      "title": "Fertilizer Recommendation",
+      "badge": "Decision Tree Classifier",
+      "subtitle": "Suggests a fertilizer category only — never invents dosages. Always confirm with a lab soil test and local agriculture expert.",
+      "submit": "Get Fertilizer Category",
+      "loading": "Checking...",
+      "loginError": "Please log in to run fertilizer guidance.",
+      "fields": {
+        "Nitrogen": "Nitrogen",
+        "Phosphorous": "Phosphorous",
+        "Potassium": "Potassium",
+        "Moisture": "Moisture (%)",
+        "Soil Type": "Soil Type",
+        "Crop Type": "Crop Type"
+      }
+    },
+    "dashboard": {
+      "title": "Farmer Dashboard",
+      "welcome": "Welcome back, {{name}} ({{role}}). Showing real records from your Supabase account.",
+      "manageProfile": "Manage Profile",
+      "loading": "Loading your dashboard...",
+      "noData": "No dashboard data available.",
+      "stats": {
+        "locations": "Saved Locations",
+        "crops": "Crop Predictions",
+        "scans": "Disease Scans",
+        "orders": "Orders"
+      },
+      "recentPredictions": "Recent Crop Predictions",
+      "noPredictions": "No saved crop predictions yet.",
+      "recentListings": "Recent Produce Listings",
+      "noListings": "No produce listings yet. Visit Produce Marketplace to publish one."
+    },
+    "inputs": {
+      "title": "Input Marketplace",
+      "subtitle": "Seeds, fertilizers, equipment, irrigation, organic supplies, and tools from Admin-approved suppliers. Checkout supports Cash on Delivery (COD) only.",
+      "searchPlaceholder": "Search products...",
+      "allCategories": "All categories",
+      "categories": {
+        "seeds": "Seeds",
+        "fertilizers": "Fertilizers",
+        "equipment": "Equipment",
+        "irrigation": "Irrigation",
+        "organic": "Organic",
+        "tools": "Tools"
+      },
+      "sort": {
+        "newest": "Newest",
+        "price_asc": "Price: Low to High",
+        "price_desc": "Price: High to Low"
+      },
+      "connectNotice": "Connect Supabase to load approved supplier products and place Cash on Delivery orders.",
+      "loading": "Loading products...",
+      "empty": "No approved input products listed yet.",
+      "stock": "In stock: {{count}}"
+    },
+    "produce": {
+      "title": "Produce Marketplace",
+      "subtitle": "Sell your harvest directly with Cash on Delivery orders. Use the optional draft helper — nothing is published until you approve it.",
+      "listTitle": "List Your Produce",
+      "cropPlaceholder": "Crop name (e.g., Onion)",
+      "qtyPlaceholder": "Quantity",
+      "pricePlaceholder": "Asking price (₹ per unit)",
+      "statePlaceholder": "State",
+      "districtPlaceholder": "District",
+      "descLabel": "Listing Description",
+      "draftBtn": "Draft Description",
+      "approvalLabel": "I have reviewed this listing and approve publishing it publicly.",
+      "publishBtn": "Publish Listing",
+      "publishedMsg": "Produce listing published!",
+      "draftMissingError": "Fill in crop, quantity, asking price, state, and district first to draft.",
+      "loginError": "Please log in to publish a produce listing.",
+      "approvalError": "Please tick the approval checkbox before publishing your listing.",
+      "availableTitle": "Available Produce",
+      "connectNotice": "Connect Supabase to save and display live produce listings.",
+      "loading": "Loading produce listings...",
+      "empty": "No produce listings published yet.",
+      "qtyTag": "Qty: {{qty}}",
+      "units": {
+        "quintal": "quintal",
+        "kg": "kg",
+        "ton": "ton",
+        "crate": "crate",
+        "bag": "bag"
+      }
+    },
+    "suppliers": {
+      "title": "Supplier Connect",
+      "subtitle": "Only Admin-approved suppliers appear here. Contact details are protected and require login.",
+      "searchPlaceholder": "Search supplier name...",
+      "districtPlaceholder": "Filter by district (e.g., Pune)",
+      "connectNotice": "Connect Supabase to browse approved suppliers.",
+      "loading": "Loading suppliers...",
+      "empty": "No approved suppliers found yet."
+    },
+    "market": {
+      "title": "Market Insights",
+      "sourceNote": "Data source: Agmarknet via data.gov.in. We never invent mandi prices or sample charts presented as real data.",
+      "loading": "Checking market dataset status...",
+      "empty": "Price history and market comparison charts will render here automatically once an approved Agmarknet CSV or data.gov.in API key is connected."
+    },
+    "weather": {
+      "title": "Farm Weather",
+      "sourceNote": "Live data via Open-Meteo (free for non-commercial use).",
+      "selectCity": "Select city",
+      "loading": "Fetching live weather...",
+      "temperature": "Temperature",
+      "humidityRain": "Humidity / Rain",
+      "windSpeed": "Wind Speed",
+      "forecastTitle": "7-Day Forecast",
+      "colDate": "Date",
+      "colMaxMin": "Max / Min",
+      "colRain": "Rainfall (mm)",
+      "colChance": "Rain Chance"
+    },
+    "assistant": {
+      "title": "AI Farming Assistant",
+      "subtitle": "Replies in your selected language ({{lang}}). The API key stays securely on the backend only.",
+      "emptyPrompt": "Ask a question about crops, soil testing, weather preparation, or selling produce.",
+      "inputPlaceholder": "Type your farming question...",
+      "sendBtn": "Send"
+    },
+    "admin": {
+      "title": "Admin Console",
+      "loading": "Loading admin data...",
+      "suppliersTitle": "Supplier Approvals",
+      "noSuppliers": "No supplier registrations yet.",
+      "approved": "Approved",
+      "pending": "Pending",
+      "approve": "Approve",
+      "revoke": "Revoke",
+      "ordersTitle": "All Orders",
+      "noOrders": "No orders placed yet.",
+      "codTag": "COD"
+    }
+  }
+}
