@@ -438,8 +438,41 @@
     "market": {
       "title": "Market Insights",
       "sourceNote": "Data source: Agmarknet via data.gov.in. We never invent mandi prices or sample charts presented as real data.",
-      "loading": "Checking market dataset status...",
-      "empty": "Price history and market comparison charts will render here automatically once an approved Agmarknet CSV or data.gov.in API key is connected."
+      "loading": "Loading mandi prices...",
+      "empty": "No mandi quotes matched your filters.",
+      "liveBadge": "Snapshot: {{date}}",
+      "stats": {
+        "quotes": "Total Quotes",
+        "states": "States",
+        "markets": "Mandis",
+        "commodities": "Crops"
+      },
+      "filters": {
+        "allStates": "All States",
+        "allCommodities": "All Crops",
+        "searchPlaceholder": "Search market, district, or crop...",
+        "sortHigh": "Highest Modal Price",
+        "sortLow": "Lowest Modal Price",
+        "sortMarket": "Market A–Z",
+        "hideOutliers": "Hide extreme outliers ({{count}})"
+      },
+      "chartTitle": "Mandi Price Comparison (₹ / quintal)",
+      "chartLegend": {
+        "min": "Min Price",
+        "modal": "Modal Price",
+        "max": "Max Price"
+      },
+      "table": {
+        "title": "Mandi Quotes ({{shown}} of {{total}})",
+        "state": "State",
+        "district": "District",
+        "market": "Market",
+        "commodity": "Crop / Variety",
+        "min": "Min (₹)",
+        "modal": "Modal (₹)",
+        "max": "Max (₹)",
+        "checkUnit": "Check unit"
+      }
     },
     "weather": {
       "title": "Farm Weather",

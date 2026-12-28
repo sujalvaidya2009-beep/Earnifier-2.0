@@ -901,14 +901,73 @@ export function fetchWeather(lat: number, lon: number) {
   return apiRequest<WeatherResponse>(`/api/weather?lat=${lat}&lon=${lon}`)
 }
 
-export function fetchMarketInsights() {
-  return apiRequest<{
-    source: string
-    data_ready: boolean
-    last_updated: string | null
-    series: Record<string, unknown>[]
-    message: string
-  }>('/api/market/insights')
+export interface MarketPriceQuote {
+  state: string
+  district: string
+  market: string
+  commodity: string
+  variety: string
+  grade: string
+  arrival_date: string
+  min_price: number
+  max_price: number
+  modal_price: number
+  outlier?: boolean
+}
+
+export interface MarketComparisonBar {
+  label: string
+  market: string
+  district: string
+  state: string
+  commodity: string
+  min_price: number
+  modal_price: number
+  max_price: number
+}
+
+export interface MarketInsightsResponse {
+  source: string
+  data_ready: boolean
+  snapshot_only?: boolean
+  last_updated: string | null
+  stats?: {
+    total_rows: number
+    states_count: number
+    districts_count: number
+    markets_count: number
+    commodities_count: number
+    filtered_count: number
+    outliers_flagged: number
+  } | null
+  filters?: {
+    states: string[]
+    commodities: string[]
+  }
+  comparison?: MarketComparisonBar[]
+  series: MarketPriceQuote[]
+  message: string
+}
+
+export interface MarketInsightsParams {
+  state?: string
+  commodity?: string
+  search?: string
+  sort?: 'modal_desc' | 'modal_asc' | 'market'
+  hide_outliers?: boolean
+  limit?: number
+}
+
+export function fetchMarketInsights(params: MarketInsightsParams = {}) {
+  const qs = new URLSearchParams()
+  if (params.state) qs.set('state', params.state)
+  if (params.commodity) qs.set('commodity', params.commodity)
+  if (params.search) qs.set('search', params.search)
+  if (params.sort) qs.set('sort', params.sort)
+  if (params.hide_outliers === false) qs.set('hide_outliers', '0')
+  if (params.limit) qs.set('limit', String(params.limit))
+  const suffix = qs.toString() ? `?${qs.toString()}` : ''
+  return apiRequest<MarketInsightsResponse>(`/api/market/insights${suffix}`)
 }
 
 export function sendChatMessage(message: string, language: SupportedLanguage) {

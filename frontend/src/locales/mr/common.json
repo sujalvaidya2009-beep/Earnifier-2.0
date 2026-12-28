@@ -438,8 +438,41 @@
     "market": {
       "title": "बाजार माहिती",
       "sourceNote": "डेटा स्रोत: data.gov.in द्वारे Agmarknet. आम्ही बनावट बाजारभाव किंवा नमुना चार्ट कधीही दाखवत नाही.",
-      "loading": "बाजार डेटासेट स्थिती तपासत आहे...",
-      "empty": "मंजूर Agmarknet CSV किंवा data.gov.in API की जोडताच भाव इतिहास व तुलना चार्ट येथे दिसतील."
+      "loading": "मंडी भाव लोड होत आहेत...",
+      "empty": "तुमच्या फिल्टरनुसार कोणतेही मंडी भाव सापडले नाहीत.",
+      "liveBadge": "स्नॅपशॉट: {{date}}",
+      "stats": {
+        "quotes": "एकूण भाव",
+        "states": "राज्ये",
+        "markets": "मंड्या",
+        "commodities": "पिके"
+      },
+      "filters": {
+        "allStates": "सर्व राज्ये",
+        "allCommodities": "सर्व पिके",
+        "searchPlaceholder": "मंडी, जिल्हा किंवा पीक शोधा...",
+        "sortHigh": "सर्वाधिक मॉडेल भाव",
+        "sortLow": "किमान मॉडेल भाव",
+        "sortMarket": "मंडी A–Z",
+        "hideOutliers": "असामान्य आकडे लपवा ({{count}})"
+      },
+      "chartTitle": "मंडी भाव तुलना (₹ / क्विंटल)",
+      "chartLegend": {
+        "min": "किमान भाव",
+        "modal": "मॉडेल भाव",
+        "max": "कमाल भाव"
+      },
+      "table": {
+        "title": "मंडी भाव ({{shown}} / {{total}})",
+        "state": "राज्य",
+        "district": "जिल्हा",
+        "market": "मंडी",
+        "commodity": "पीक / वाण",
+        "min": "किमान (₹)",
+        "modal": "मॉडेल (₹)",
+        "max": "कमाल (₹)",
+        "checkUnit": "एकक तपासा"
+      }
     },
     "weather": {
       "title": "शेती हवामान",

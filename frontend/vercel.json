@@ -5,6 +5,9 @@
   "functions": {
     "api/crop/predict.js": {
       "includeFiles": "api/_crop_rf_model.json"
+    },
+    "api/market/insights.js": {
+      "includeFiles": "api/_market_snapshot.json"
     }
   }
 }

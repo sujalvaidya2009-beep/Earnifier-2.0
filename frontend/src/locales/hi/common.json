@@ -438,8 +438,41 @@
     "market": {
       "title": "बाज़ार जानकारी",
       "sourceNote": "डेटा स्रोत: data.gov.in के माध्यम से Agmarknet। हम कभी नकली मंडी मूल्य या नमूना चार्ट नहीं दिखाते।",
-      "loading": "बाज़ार डेटासेट स्थिति जाँची जा रही है...",
-      "empty": "स्वीकृत Agmarknet CSV या data.gov.in API कुंजी जुड़ते ही मूल्य इतिहास और तुलना चार्ट यहाँ दिखेंगे।"
+      "loading": "मंडी भाव लोड हो रहे हैं...",
+      "empty": "आपके फ़िल्टर से कोई मंडी भाव नहीं मिला।",
+      "liveBadge": "स्नैपशॉट: {{date}}",
+      "stats": {
+        "quotes": "कुल भाव",
+        "states": "राज्य",
+        "markets": "मंडियाँ",
+        "commodities": "फ़सलें"
+      },
+      "filters": {
+        "allStates": "सभी राज्य",
+        "allCommodities": "सभी फ़सलें",
+        "searchPlaceholder": "मंडी, ज़िला या फ़सल खोजें...",
+        "sortHigh": "उच्चतम मॉडल भाव",
+        "sortLow": "न्यूनतम मॉडल भाव",
+        "sortMarket": "मंडी A–Z",
+        "hideOutliers": "असामान्य मान छुपाएँ ({{count}})"
+      },
+      "chartTitle": "मंडी मूल्य तुलना (₹ / क्विंटल)",
+      "chartLegend": {
+        "min": "न्यूनतम भाव",
+        "modal": "मॉडल भाव",
+        "max": "अधिकतम भाव"
+      },
+      "table": {
+        "title": "मंडी भाव ({{shown}} / {{total}})",
+        "state": "राज्य",
+        "district": "ज़िला",
+        "market": "मंडी",
+        "commodity": "फ़सल / किस्म",
+        "min": "न्यूनतम (₹)",
+        "modal": "मॉडल (₹)",
+        "max": "अधिकतम (₹)",
+        "checkUnit": "इकाई जाँचें"
+      }
     },
     "weather": {
       "title": "कृषि मौसम",
