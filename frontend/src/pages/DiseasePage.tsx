@@ -95,12 +95,14 @@ export function DiseasePage() {
             {t('pages.disease.resultTitle', { status: result.status })}
           </h2>
           <p className="text-sm text-off-white/85">{result.message}</p>
-          <p className="text-xs text-off-white/65">
-            {t('pages.disease.metrics', {
-              sharpness: result.sharpness_score,
-              ratio: (result.plant_color_ratio * 100).toFixed(1),
-            })}
-          </p>
+          {(result.sharpness_score > 0 || result.plant_color_ratio > 0) && (
+            <p className="text-xs text-off-white/65">
+              {t('pages.disease.metrics', {
+                sharpness: result.sharpness_score,
+                ratio: (result.plant_color_ratio * 100).toFixed(1),
+              })}
+            </p>
+          )}
           <AlertBanner variant="info" message={result.rejection_warning} />
         </div>
       )}
