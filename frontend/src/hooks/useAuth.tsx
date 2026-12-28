@@ -46,10 +46,32 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (data.preferred_language) {
         void setAppLanguage(data.preferred_language)
       }
-    } catch (err) {
-      // Fall back to user metadata only for display label if backend API is temporarily unreachable
+      return
+    } catch {
+      // On Vercel (without the Python backend), read the caller's own row directly via RLS-protected Supabase client
+    }
+
+    if (supabase && activeSession.user?.id) {
+      const { data: row, error } = await supabase
+        .from('profiles')
+        .select('*')
+        .eq('id', activeSession.user.id)
+        .maybeSingle()
+
+      if (!error && row) {
+        const directProfile = {
+          ...(row as Profile),
+          email: activeSession.user.email ?? null,
+        }
+        setProfile(directProfile)
+        setProfileError(null)
+        if (directProfile.preferred_language) {
+          void setAppLanguage(directProfile.preferred_language)
+        }
+        return
+      }
       setProfile(null)
-      setProfileError(err instanceof Error ? err.message : 'Unable to load profile.')
+      setProfileError(error?.message ?? 'Profile not found yet.')
     }
   }, [])
 
