@@ -22,6 +22,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "howItWorks": "How It Works",
     "aiTools": "AI Tools",
     "marketplace": "Marketplace",
     "produce": "Produce",
@@ -473,6 +474,87 @@
       "ordersTitle": "All Orders",
       "noOrders": "No orders placed yet.",
       "codTag": "COD"
+    },
+    "howItWorks": {
+      "eyebrow": "Step-by-Step Guide",
+      "title": "How Earnifier 2.0 Works",
+      "subtitle": "From creating your free account to checking weather, using AI insights, buying farm inputs, and selling your harvest — all in one honest, easy-to-use platform.",
+      "ctaSignup": "Create Free Account",
+      "ctaTools": "Explore AI Tools",
+      "journeyTitle": "Your 4-Step Farming Journey",
+      "journeySubtitle": "Designed to be simple on mobile phones in English, Hindi, and Marathi.",
+      "steps": {
+        "s1": {
+          "title": "Create your account",
+          "desc": "Sign up securely with your email as a Farmer, Buyer, or Supplier. Admin accounts can never be created publicly, and suppliers require Admin approval before selling.",
+          "tag": "Supabase Auth + RLS",
+          "cta": "Sign up now"
+        },
+        "s2": {
+          "title": "Check live weather & ask the AI Assistant",
+          "desc": "Monitor real-time temperature, humidity, wind, and 7-day rainfall forecasts via Open-Meteo. Ask farming questions anytime in English, Hindi, or Marathi.",
+          "tag": "Live Now",
+          "cta": "Open AI Assistant"
+        },
+        "s3": {
+          "title": "Use data-backed AI decision tools",
+          "desc": "Enter soil NPK, climate, or leaf photos across Crop Recommendation, Disease Detection, Price Prediction, and Fertilizer Guidance. Each tool clearly notes its limits and advises soil testing.",
+          "tag": "Honest AI",
+          "cta": "View AI Tools"
+        },
+        "s4": {
+          "title": "Buy inputs & sell produce safely",
+          "desc": "Browse seeds, fertilizers, and tools from approved suppliers. Farmers list produce with an optional draft helper and approve before publishing. Checkout is Cash on Delivery (COD) only.",
+          "tag": "COD Only",
+          "cta": "Open Marketplace"
+        }
+      },
+      "rolesTitle": "How Each Role Uses Earnifier 2.0",
+      "rolesSubtitle": "Permissions are enforced securely on both the backend API and database Row Level Security.",
+      "roles": {
+        "farmer": {
+          "p1": "Check live local weather and ask questions in EN, HI, or MR.",
+          "p2": "Run AI crop, disease, price, and fertilizer tools and save records privately.",
+          "p3": "Buy inputs from Admin-approved suppliers via Cash on Delivery.",
+          "p4": "List harvest produce (approving every draft before publishing) and handle orders."
+        },
+        "buyer": {
+          "p1": "Browse active farmer produce listings by crop and district.",
+          "p2": "Compare quantity, unit, harvest details, and asking price transparently.",
+          "p3": "Place Cash on Delivery orders directly with farmers.",
+          "p4": "Track order status from placed to delivered."
+        },
+        "supplier": {
+          "p1": "Register your agricultural supply business and wait for Admin approval.",
+          "p2": "Once approved, list seeds, fertilizers, equipment, irrigation, and tools.",
+          "p3": "Manage product stock safely with oversell protection.",
+          "p4": "Keep business contact details protected behind user login."
+        },
+        "admin": {
+          "p1": "Approve or revoke supplier accounts before their products appear publicly.",
+          "p2": "Moderate produce listings to keep the marketplace trustworthy.",
+          "p3": "View all platform orders across buyers and sellers.",
+          "p4": "Admin roles are granted manually in the database — never through public sign-up."
+        }
+      },
+      "safetyTitle": "Built on Honesty & Security",
+      "safety": {
+        "cod": {
+          "title": "Cash on Delivery Only",
+          "desc": "No surprise online payment gateways. Orders protect stock automatically against overselling."
+        },
+        "privacy": {
+          "title": "Row Level Security (RLS)",
+          "desc": "Your profile, farm locations, scans, and orders stay private. Public visitors never see supplier phone numbers."
+        },
+        "realData": {
+          "title": "Zero Fake Statistics",
+          "desc": "Live weather uses Open-Meteo and unfinished ML models are honestly marked Coming soon until trained on approved datasets."
+        }
+      },
+      "finalTitle": "Ready to get started?",
+      "finalSubtitle": "Choose your language, create an account, and explore Earnifier 2.0 at your own pace.",
+      "finalWeather": "Check Live Weather"
     }
   }
 }

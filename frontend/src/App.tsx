@@ -13,6 +13,7 @@ import { DiseasePage } from './pages/DiseasePage'
 import { FertilizerPage } from './pages/FertilizerPage'
 import { ForgotPasswordPage } from './pages/ForgotPasswordPage'
 import { HomePage } from './pages/HomePage'
+import { HowItWorksPage } from './pages/HowItWorksPage'
 import { InputMarketplacePage } from './pages/InputMarketplacePage'
 import { LoginPage } from './pages/LoginPage'
 import { MarketInsightsPage } from './pages/MarketInsightsPage'
@@ -40,6 +41,7 @@ export function App() {
           <Route element={<MainLayout />}>
             <Route index element={<EntryRoute />} />
             <Route path="/home" element={<HomePage />} />
+            <Route path="/how-it-works" element={<HowItWorksPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/ai-tools" element={<AiToolsPage />} />
             <Route path="/ai-tools/crop" element={<CropPage />} />

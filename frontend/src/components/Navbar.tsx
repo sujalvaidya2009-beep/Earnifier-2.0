@@ -62,6 +62,9 @@ export function Navbar() {
           <NavLink to="/assistant" className={navLinkClass}>
             {t('nav.assistant')}
           </NavLink>
+          <NavLink to="/how-it-works" className={navLinkClass}>
+            {t('nav.howItWorks')}
+          </NavLink>
           <NavLink to="/about" className={navLinkClass}>
             {t('nav.about')}
           </NavLink>
@@ -152,6 +155,9 @@ export function Navbar() {
             </NavLink>
             <NavLink to="/assistant" className={navLinkClass} onClick={() => setMenuOpen(false)}>
               {t('nav.assistant')}
+            </NavLink>
+            <NavLink to="/how-it-works" className={navLinkClass} onClick={() => setMenuOpen(false)}>
+              {t('nav.howItWorks')}
             </NavLink>
             <NavLink to="/about" className={navLinkClass} onClick={() => setMenuOpen(false)}>
               {t('nav.about')}

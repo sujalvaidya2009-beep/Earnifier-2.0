@@ -389,9 +389,18 @@ export function HomePage() {
 
       {/* How It Works */}
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight text-off-white">
-          {t('home.howItWorksTitle')}
-        </h2>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-3xl font-bold tracking-tight text-off-white">
+            {t('home.howItWorksTitle')}
+          </h2>
+          <Link
+            to="/how-it-works"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-lime hover:underline"
+          >
+            {t('nav.howItWorks')}
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {(['step1', 'step2', 'step3'] as const).map((step, i) => (

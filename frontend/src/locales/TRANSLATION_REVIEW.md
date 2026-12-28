@@ -19,5 +19,6 @@ All interface text lives in:
 - [ ] `aiTools.tools.*` — confirm technical ML terms (e.g., *प्रीसिजन*, *रिकॉल*, *कन्फ्यूजन मॅट्रिक्स*) read naturally in Marathi.
 - [ ] `auth.*`, `profile.*`, `protected.*` — verify form labels, validation errors, and role wording (*पुरवठादार*, *खरेदीदार*, *अॅडमिन*).
 - [ ] `pages.*` (Crop, Disease, Price, Fertilizer, Dashboard, Input/Produce Marketplace, Suppliers, Market Insights, Weather, Assistant, Admin) — review full page copy in both `hi/common.json` and `mr/common.json` with a native speaker.
+- [ ] `nav.howItWorks` & `pages.howItWorks.*` — review the new How It Works page copy in `hi/common.json` and `mr/common.json`.
 
 > **Rule:** When adding new strings in future phases, add them to `en`, `hi`, and `mr` together and log new `hi`/`mr` keys here until reviewed.

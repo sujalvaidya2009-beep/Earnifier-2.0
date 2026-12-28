@@ -63,4 +63,23 @@ describe('Earnifier 2.0 UI', () => {
     await user.selectOptions(selector, 'en')
     expect(screen.getByRole('heading', { name: /Crop Recommendation/i })).toBeInTheDocument()
   })
+
+  it('renders the How It Works page with interactive role tabs and EN/HI/MR text', async () => {
+    const user = userEvent.setup()
+    window.history.pushState({}, '', '/how-it-works')
+    render(<App />)
+
+    expect(screen.getByRole('heading', { name: /How Earnifier 2\.0 Works/i })).toBeInTheDocument()
+    await user.click(screen.getByRole('tab', { name: /Supplier/i }))
+    expect(screen.getByText(/oversell protection/i)).toBeInTheDocument()
+
+    const selector = screen.getAllByLabelText(/Language|भाषा/i)[0]
+    await user.selectOptions(selector, 'hi')
+    expect(screen.getByRole('heading', { name: /Earnifier 2\.0 कैसे काम करता है/i })).toBeInTheDocument()
+
+    await user.selectOptions(selector, 'mr')
+    expect(screen.getByRole('heading', { name: /Earnifier 2\.0 कसे काम करते/i })).toBeInTheDocument()
+
+    await user.selectOptions(selector, 'en')
+  })
 })
