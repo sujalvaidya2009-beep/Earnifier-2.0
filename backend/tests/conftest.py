@@ -237,6 +237,7 @@ def client(fake_db: dict[str, Any], monkeypatch: pytest.MonkeyPatch) -> TestClie
         allowed_origins="http://localhost:5173",
         supabase_url="https://test-project.supabase.co",
         supabase_anon_key="test-anon-key",
+        ai_api_key="",
     )
 
     def _fake_anon_client(_settings: Settings) -> FakeSupabaseClient:

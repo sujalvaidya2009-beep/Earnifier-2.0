@@ -100,7 +100,7 @@ async def farming_assistant(
     )
 
     try:
-        async with httpx.AsyncClient(timeout=20.0) as client:
+        async with httpx.AsyncClient(timeout=25.0) as client:
             resp = await client.post(
                 f"{settings.ai_api_base_url.rstrip('/')}/chat/completions",
                 headers={"Authorization": f"Bearer {settings.ai_api_key}"},
@@ -110,16 +110,28 @@ async def farming_assistant(
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": payload.message},
                     ],
-                    "max_tokens": 500,
+                    "max_tokens": 900,
                 },
             )
+            if resp.status_code == 429:
+                raise HTTPException(
+                    status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+                    detail="AI service is busy (rate limit reached). Please wait 10 seconds and try again.",
+                )
             resp.raise_for_status()
             data = resp.json()
-            reply_text = data["choices"][0]["message"]["content"].strip()
+            reply_text = (data["choices"][0]["message"].get("content") or "").strip()
+            if not reply_text:
+                raise HTTPException(
+                    status_code=status.HTTP_502_BAD_GATEWAY,
+                    detail="The AI assistant returned an empty reply. Please try again.",
+                )
+    except HTTPException:
+        raise
     except Exception as exc:
         raise HTTPException(
             status_code=status.HTTP_502_BAD_GATEWAY,
-            detail="AI assistant provider request failed.",
+            detail="AI service is temporarily unavailable. Please try again in a moment.",
         ) from exc
 
     return ChatResponse(
