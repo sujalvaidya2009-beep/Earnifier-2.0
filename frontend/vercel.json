@@ -1,5 +1,10 @@
 {
   "rewrites": [
     { "source": "/((?!api/).*)", "destination": "/index.html" }
-  ]
+  ],
+  "functions": {
+    "api/crop/predict.js": {
+      "includeFiles": "api/_crop_rf_model.json"
+    }
+  }
 }

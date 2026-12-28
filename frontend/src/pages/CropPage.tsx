@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react'
 import { Sprout } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { AlertBanner, ComingSoonBadge } from '../components/StatusUI'
+import { AlertBanner } from '../components/StatusUI'
 import { useAuth } from '../hooks/useAuth'
 import { predictCrop, type CropPredictResponse } from '../services/api'
+import { supabase } from '../services/supabase'
 
 export function CropPage() {
   const { t } = useTranslation()
@@ -41,7 +42,7 @@ export function CropPage() {
     }
     setLoading(true)
     try {
-      const res = await predictCrop(session.access_token, {
+      const payload = {
         N: Number(form.N),
         P: Number(form.P),
         K: Number(form.K),
@@ -49,8 +50,26 @@ export function CropPage() {
         humidity: Number(form.humidity),
         ph: Number(form.ph),
         rainfall: Number(form.rainfall),
-      })
-      setResult(res)
+      }
+      const res = await predictCrop(session.access_token, payload)
+      let isSaved = res.saved
+      if (!isSaved && supabase && session.user?.id) {
+        const { error: saveErr } = await supabase.from('crop_predictions').insert({
+          user_id: session.user.id,
+          nitrogen: payload.N,
+          phosphorus: payload.P,
+          potassium: payload.K,
+          temperature: payload.temperature,
+          humidity: payload.humidity,
+          ph: payload.ph,
+          rainfall: payload.rainfall,
+          top_predictions: res.top_crops,
+          model_version: res.model_version,
+          explanation: res.top_crops[0]?.explanation ?? '',
+        })
+        if (!saveErr) isSaved = true
+      }
+      setResult({ ...res, saved: isSaved })
     } catch (err) {
       setError(err instanceof Error ? err.message : t('common.error'))
     } finally {
@@ -64,7 +83,10 @@ export function CropPage() {
         <div className="flex flex-wrap items-center gap-3">
           <Sprout className="h-7 w-7 text-accent-lime" aria-hidden="true" />
           <h1 className="text-3xl font-extrabold text-off-white">{t('pages.crop.title')}</h1>
-          <ComingSoonBadge label={t('pages.crop.badge')} />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-green/20 px-3 py-1 text-xs font-semibold text-accent-lime ring-1 ring-accent-green/45">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent-lime" aria-hidden="true" />
+            {t('pages.crop.badge')} · Live
+          </span>
         </div>
         <p className="text-sm text-off-white/75">{t('pages.crop.subtitle')}</p>
       </header>

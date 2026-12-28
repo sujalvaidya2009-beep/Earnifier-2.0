@@ -10,6 +10,7 @@ import joblib
 ML_ROOT = Path(__file__).resolve().parents[2] / "ml"
 
 CROP_MODEL_PATH = ML_ROOT / "crop" / "crop_rf_bundle.joblib"
+CROP_JSON_MODEL_PATH = ML_ROOT / "crop" / "crop_rf_model.json"
 DISEASE_MODEL_PATH = ML_ROOT / "disease" / "mobilenetv2_disease.keras"
 DISEASE_CLASSES_PATH = ML_ROOT / "disease" / "classes.json"
 PRICE_MODEL_PATH = ML_ROOT / "price" / "price_rf_bundle.joblib"
@@ -19,7 +20,7 @@ FERT_MODEL_PATH = ML_ROOT / "fertilizer" / "fertilizer_dt_bundle.joblib"
 def get_models_status() -> dict[str, dict[str, Any]]:
     return {
         "crop": {
-            "ready": CROP_MODEL_PATH.exists(),
+            "ready": CROP_MODEL_PATH.exists() or CROP_JSON_MODEL_PATH.exists(),
             "model_type": "Random Forest Classifier",
             "dataset_needed": "backend/datasets/Crop_recommendation.csv (Apache 2.0)",
         },
